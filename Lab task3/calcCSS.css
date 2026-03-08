@@ -1,0 +1,129 @@
+/* =========================
+   Reset Styles
+========================= */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen, Ubuntu, Cantarell, "Open Sans", "Helvetica Neue", sans-serif;
+}
+
+/* =========================
+   Body Styling
+========================= */
+body {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: #f5f5f5;
+    padding: 20px;
+}
+
+/* =========================
+   Calculator Title
+========================= */
+h2 {
+    margin-bottom: 20px;
+    color: #333;
+}
+
+/* =========================
+   Display
+========================= */
+.display {
+    width: 320px;
+    height: 60px;
+    background-color: #1c1c1c;
+    color: #fff;
+    font-size: 2rem;
+    text-align: right;
+    padding: 10px 20px;
+    border-radius: 15px;
+    margin-bottom: 20px;
+    /* شلت السطر اللي فيه scroll */
+    /* overflow-x: auto; */
+    white-space: nowrap; /* تمنع كسر النص لسطر جديد */
+    overflow: hidden;    /* تمنع أي scroll */
+}
+
+/* =========================
+   Rows of Buttons
+========================= */
+.NumbersAndOperations > .NumbersAndOperations {
+    display: flex; /* arrange buttons in a row */
+    justify-content: space-between;
+    margin-bottom: 10px;
+    width: 320px;
+}
+
+/* =========================
+   Buttons Styling
+========================= */
+button {
+    width: 70px;
+    height: 70px;
+    font-size: 1.5rem;
+    border: none;
+    border-radius: 50%;
+    cursor: pointer;
+    transition: all 0.2s;
+    box-shadow: 0 5px #999;
+}
+
+/* =========================
+   Number Buttons
+========================= */
+button.number {
+    background-color: #e0e0e0;
+    color: #000;
+}
+
+button.number:hover {
+    background-color: #d6d6d6;
+}
+
+/* =========================
+   Operator Buttons
+========================= */
+button.op {
+    background-color: #ff9500;
+    color: #fff;
+}
+
+button.op:hover {
+    background-color: #e08500;
+}
+
+/* =========================
+   Special Buttons (AC, 00, %)
+========================= */
+.NumbersAndOperations > .NumbersAndOperations:first-child button:first-child {
+    background-color: #ff3b30; /* AC button */
+    color: #fff;
+}
+
+.NumbersAndOperations > .NumbersAndOperations:first-child button:first-child:hover {
+    background-color: #e03228;
+}
+
+/* =========================
+   Press Effect
+========================= */
+button:active {
+    box-shadow: 0 2px #666;
+    transform: translateY(3px);
+}
+
+/* =========================
+   Adjust Last Row (0 button bigger)
+========================= */
+.NumbersAndOperations > .NumbersAndOperations:last-child button:first-child {
+    width: 150px;
+    border-radius: 35px;
+}
+
+
+
+body{
+    background-color: gray;
+}
